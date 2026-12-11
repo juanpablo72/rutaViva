@@ -1,0 +1,67 @@
+{
+  "@@locale": "en",
+  "appTitle": "Ruta Viva",
+  "@appTitle": {
+    "description": "App display name. Same in every language."
+  },
+  "languageName": "English",
+  "@languageName": {
+    "description": "Name of this language written in this language. Shown in the language selector."
+  },
+  "splashTagline": "Plan it. Live it.",
+  "@splashTagline": {
+    "description": "Short slogan on the splash screen."
+  },
+  "loginTitle": "Your next trip starts here",
+  "@loginTitle": {
+    "description": "Headline on the login screen."
+  },
+  "loginPlaceholderBody": "Sign-in is coming in the next update. For now, take a look around.",
+  "@loginPlaceholderBody": {
+    "description": "Temporary text on the login screen until authentication is built."
+  },
+  "loginExploreButton": "Explore the app",
+  "@loginExploreButton": {
+    "description": "Temporary button that opens the home screen without signing in."
+  },
+  "homeTitle": "My trips",
+  "@homeTitle": {
+    "description": "Title of the home screen that lists the user's trips."
+  },
+  "homeEmptyTitle": "No trips yet",
+  "@homeEmptyTitle": {
+    "description": "Title of the empty state when the user has no trips."
+  },
+  "homeEmptyBody": "Your adventures will show up here.",
+  "@homeEmptyBody": {
+    "description": "Body of the empty state when the user has no trips."
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Title of the settings screen and tooltip of the button that opens it."
+  },
+  "settingsLanguageSection": "Language",
+  "@settingsLanguageSection": {
+    "description": "Section header for the language selector."
+  },
+  "settingsLanguageSystem": "System default",
+  "@settingsLanguageSystem": {
+    "description": "Language option that follows the device language."
+  },
+  "settingsThemeSection": "Appearance",
+  "@settingsThemeSection": {
+    "description": "Section header for the light/dark theme selector."
+  },
+  "settingsThemeSystem": "System",
+  "@settingsThemeSystem": {
+    "description": "Theme option that follows the device setting."
+  },
+  "settingsThemeLight": "Light",
+  "@settingsThemeLight": {
+    "description": "Light theme option."
+  },
+  "settingsThemeDark": "Dark",
+  "@settingsThemeDark": {
+    "description": "Dark theme option."
+  }
+}

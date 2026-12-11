@@ -1,0 +1,19 @@
+{
+  "@@locale": "es",
+  "appTitle": "Ruta Viva",
+  "languageName": "Español",
+  "splashTagline": "Planéalo. Vívelo.",
+  "loginTitle": "Tu próximo viaje empieza aquí",
+  "loginPlaceholderBody": "El inicio de sesión llega en la próxima actualización. Por ahora, echa un vistazo.",
+  "loginExploreButton": "Explorar la app",
+  "homeTitle": "Mis viajes",
+  "homeEmptyTitle": "Aún no tienes viajes",
+  "homeEmptyBody": "Tus aventuras aparecerán aquí.",
+  "settingsTitle": "Ajustes",
+  "settingsLanguageSection": "Idioma",
+  "settingsLanguageSystem": "Predeterminado del sistema",
+  "settingsThemeSection": "Apariencia",
+  "settingsThemeSystem": "Sistema",
+  "settingsThemeLight": "Claro",
+  "settingsThemeDark": "Oscuro"
+}
