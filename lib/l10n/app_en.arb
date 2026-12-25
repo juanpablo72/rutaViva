@@ -12,18 +12,6 @@
   "@splashTagline": {
     "description": "Short slogan on the splash screen."
   },
-  "loginTitle": "Your next trip starts here",
-  "@loginTitle": {
-    "description": "Headline on the login screen."
-  },
-  "loginPlaceholderBody": "Sign-in is coming in the next update. For now, take a look around.",
-  "@loginPlaceholderBody": {
-    "description": "Temporary text on the login screen until authentication is built."
-  },
-  "loginExploreButton": "Explore the app",
-  "@loginExploreButton": {
-    "description": "Temporary button that opens the home screen without signing in."
-  },
   "homeTitle": "My trips",
   "@homeTitle": {
     "description": "Title of the home screen that lists the user's trips."
@@ -63,5 +51,210 @@
   "settingsThemeDark": "Dark",
   "@settingsThemeDark": {
     "description": "Dark theme option."
+  },
+  "loginTitle": "Welcome back",
+  "@loginTitle": {
+    "description": "Headline when signing in."
+  },
+  "registerTitle": "Your next trip starts here",
+  "@registerTitle": {
+    "description": "Headline when creating an account."
+  },
+  "authNameLabel": "Name",
+  "@authNameLabel": {
+    "description": "Label of the name field."
+  },
+  "authEmailLabel": "Email",
+  "@authEmailLabel": {
+    "description": "Label of the email field."
+  },
+  "authPasswordLabel": "Password",
+  "@authPasswordLabel": {
+    "description": "Label of the password field."
+  },
+  "authPasswordHelper": "At least 8 characters, with a letter and a number",
+  "@authPasswordHelper": {
+    "description": "Password rules shown when registering."
+  },
+  "authShowPassword": "Show password",
+  "@authShowPassword": {
+    "description": "Tooltip of the button that reveals the password."
+  },
+  "authHidePassword": "Hide password",
+  "@authHidePassword": {
+    "description": "Tooltip of the button that hides the password."
+  },
+  "authSignInButton": "Sign in",
+  "@authSignInButton": {
+    "description": "Button that signs in with email."
+  },
+  "authRegisterButton": "Create account",
+  "@authRegisterButton": {
+    "description": "Button that registers with email."
+  },
+  "authGoogleButton": "Continue with Google",
+  "@authGoogleButton": {
+    "description": "Button that signs in with Google."
+  },
+  "authDivider": "or",
+  "@authDivider": {
+    "description": "Separator between email and Google sign-in."
+  },
+  "authForgotPassword": "Forgot your password?",
+  "@authForgotPassword": {
+    "description": "Link to the password reset screen."
+  },
+  "authSwitchToRegister": "New here? Create an account",
+  "@authSwitchToRegister": {
+    "description": "Switches the form to registration."
+  },
+  "authSwitchToSignIn": "Already have an account? Sign in",
+  "@authSwitchToSignIn": {
+    "description": "Switches the form to sign-in."
+  },
+  "resetTitle": "Reset your password",
+  "@resetTitle": {
+    "description": "Headline of the password reset screen."
+  },
+  "resetBody": "Enter your email and we will send you a link to choose a new password.",
+  "@resetBody": {
+    "description": "Instructions on the password reset screen."
+  },
+  "resetButton": "Send link",
+  "@resetButton": {
+    "description": "Button that sends the reset email."
+  },
+  "resetSentTitle": "Check your inbox",
+  "@resetSentTitle": {
+    "description": "Title after requesting a password reset."
+  },
+  "resetSentBody": "If {email} has an account, you will get a link in a few minutes. Check your spam folder too.",
+  "@resetSentBody": {
+    "description": "Neutral confirmation that does not reveal whether the account exists.",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "resetBackToSignIn": "Back to sign in",
+  "@resetBackToSignIn": {
+    "description": "Returns to the sign-in screen."
+  },
+  "validationRequired": "This field is required",
+  "@validationRequired": {
+    "description": "Shown when a field is empty."
+  },
+  "validationEmailInvalid": "Enter a valid email",
+  "@validationEmailInvalid": {
+    "description": "Shown when the email format is wrong."
+  },
+  "validationPasswordShort": "Use at least 8 characters",
+  "@validationPasswordShort": {
+    "description": "Shown when a new password is too short."
+  },
+  "validationPasswordSimple": "Include a letter and a number",
+  "@validationPasswordSimple": {
+    "description": "Shown when a new password lacks a letter or a number."
+  },
+  "errorNetwork": "No connection. Check your internet and try again.",
+  "@errorNetwork": {
+    "description": "Network error."
+  },
+  "errorPermission": "You do not have permission to do this.",
+  "@errorPermission": {
+    "description": "Rejected by the security rules."
+  },
+  "errorUnexpected": "Something went wrong. Try again.",
+  "@errorUnexpected": {
+    "description": "Generic error."
+  },
+  "errorInvalidCredentials": "Incorrect email or password.",
+  "@errorInvalidCredentials": {
+    "description": "Wrong credentials."
+  },
+  "errorEmailInUse": "This email already has an account. Try signing in.",
+  "@errorEmailInUse": {
+    "description": "Email already registered."
+  },
+  "errorWeakPassword": "Choose a stronger password.",
+  "@errorWeakPassword": {
+    "description": "Firebase rejected the password."
+  },
+  "errorUserDisabled": "This account has been disabled.",
+  "@errorUserDisabled": {
+    "description": "Disabled account."
+  },
+  "errorTooManyRequests": "Too many attempts. Wait a few minutes and try again.",
+  "@errorTooManyRequests": {
+    "description": "Rate limited."
+  },
+  "errorRequiresRecentLogin": "For your security, confirm your identity again.",
+  "@errorRequiresRecentLogin": {
+    "description": "Re-authentication needed."
+  },
+  "errorUserMismatch": "That is a different account. Choose the one you are signed in with.",
+  "@errorUserMismatch": {
+    "description": "Re-authenticated with another account."
+  },
+  "errorDifferentProvider": "This email uses another sign-in method.",
+  "@errorDifferentProvider": {
+    "description": "Account exists with another provider."
+  },
+  "errorProviderDisabled": "This sign-in method is not available right now.",
+  "@errorProviderDisabled": {
+    "description": "Provider not enabled in Firebase."
+  },
+  "errorSessionExpired": "Your session expired. Sign in again.",
+  "@errorSessionExpired": {
+    "description": "Session no longer valid."
+  },
+  "errorGoogleUnavailable": "Google sign-in is not available right now. Use your email instead.",
+  "@errorGoogleUnavailable": {
+    "description": "Google Sign-In misconfigured."
+  },
+  "errorCancelled": "Sign-in was cancelled.",
+  "@errorCancelled": {
+    "description": "The user closed the Google dialog."
+  },
+  "commonCancel": "Cancel",
+  "@commonCancel": {
+    "description": "Generic cancel button."
+  },
+  "accountSection": "Account",
+  "@accountSection": {
+    "description": "Settings section header for the account."
+  },
+  "accountSignOut": "Sign out",
+  "@accountSignOut": {
+    "description": "Signs the user out."
+  },
+  "accountSignOutTitle": "Sign out?",
+  "@accountSignOutTitle": {
+    "description": "Title of the sign-out confirmation."
+  },
+  "accountSignOutBody": "You will need an internet connection to sign in again.",
+  "@accountSignOutBody": {
+    "description": "Body of the sign-out confirmation."
+  },
+  "accountDelete": "Delete account",
+  "@accountDelete": {
+    "description": "Opens and confirms account deletion."
+  },
+  "accountDeleteTitle": "Delete your account?",
+  "@accountDeleteTitle": {
+    "description": "Title of the delete-account dialog."
+  },
+  "accountDeleteBody": "Your account and all your trips, places and expenses will be deleted forever. This cannot be undone.",
+  "@accountDeleteBody": {
+    "description": "Warning before deleting the account."
+  },
+  "accountDeletePasswordHint": "Enter your password to confirm.",
+  "@accountDeletePasswordHint": {
+    "description": "Asks for the password before deleting."
+  },
+  "accountDeleteGoogleHint": "We will ask you to choose your Google account to confirm.",
+  "@accountDeleteGoogleHint": {
+    "description": "Explains Google re-authentication before deleting."
   }
 }
