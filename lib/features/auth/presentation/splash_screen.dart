@@ -1,27 +1,20 @@
-import 'dart:async';
-
 import 'package:material_ui/material_ui.dart';
-import 'package:go_router/go_router.dart';
 
-import '../../../core/routing/route_names.dart';
 import '../../../core/theme/app_dimens.dart';
 import '../../../core/theme/app_gradients.dart';
 import '../../../core/theme/app_motion.dart';
 import '../../../l10n/app_localizations.dart';
 
-/// Branded splash. In Phase 1 it will wait for the auth state instead of a
-/// fixed delay.
+/// Branded splash, shown only until the stored session is read. The router
+/// leaves it as soon as the session is known.
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
-
-  static const displayDuration = Duration(milliseconds: 1200);
 
   @override
   State<SplashScreen> createState() => _SplashScreenState();
 }
 
 class _SplashScreenState extends State<SplashScreen> {
-  Timer? _timer;
   bool _visible = false;
 
   @override
@@ -30,15 +23,6 @@ class _SplashScreenState extends State<SplashScreen> {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) setState(() => _visible = true);
     });
-    _timer = Timer(SplashScreen.displayDuration, () {
-      if (mounted) context.goNamed(RouteNames.login);
-    });
-  }
-
-  @override
-  void dispose() {
-    _timer?.cancel();
-    super.dispose();
   }
 
   @override

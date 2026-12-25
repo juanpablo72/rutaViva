@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_dimens.dart';
 import '../../../l10n/app_localizations.dart';
+import '../../auth/presentation/widgets/account_section.dart';
 import '../domain/app_settings.dart';
 import 'settings_controller.dart';
 
@@ -65,6 +66,9 @@ class SettingsScreen extends ConsumerWidget {
               ],
             ),
           ),
+          const SizedBox(height: AppSpacing.lg),
+          _SectionHeader(l10n.accountSection),
+          const AccountSection(),
         ],
       ),
     );

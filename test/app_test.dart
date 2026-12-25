@@ -1,37 +1,20 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:ruta_viva/app.dart';
-import 'package:ruta_viva/features/auth/presentation/splash_screen.dart';
+import 'package:ruta_viva/features/auth/presentation/login_screen.dart';
 import 'package:ruta_viva/features/settings/domain/app_settings.dart';
-import 'package:ruta_viva/features/settings/presentation/settings_controller.dart';
 
+import 'helpers/fake_auth_repository.dart';
 import 'helpers/fake_settings_repository.dart';
+import 'helpers/pump_app.dart';
 
 void main() {
-  Future<FakeSettingsRepository> pumpApp(
-    WidgetTester tester, {
-    AppSettings settings = const AppSettings(languageCode: 'en'),
-  }) async {
-    final repository = FakeSettingsRepository(settings);
-    await tester.pumpWidget(
-      ProviderScope(
-        overrides: [settingsRepositoryProvider.overrideWithValue(repository)],
-        child: const RutaVivaApp(),
-      ),
-    );
-    // Let the splash finish and navigate to login.
-    await tester.pump(SplashScreen.displayDuration);
-    await tester.pumpAndSettle();
-    return repository;
-  }
+  testWidgets('without a session the app opens on login', (tester) async {
+    await pumpApp(tester, auth: FakeAuthRepository());
+    expect(find.byType(LoginScreen), findsOneWidget);
+  });
 
-  testWidgets('splash → login → home flow', (tester) async {
-    await pumpApp(tester);
-
-    await tester.tap(find.text('Explore the app'));
-    await tester.pumpAndSettle();
-
+  testWidgets('with a stored session the app opens on home', (tester) async {
+    await pumpApp(tester, auth: FakeAuthRepository(user: testUser));
     expect(find.text('My trips'), findsOneWidget);
     expect(find.text('No trips yet'), findsOneWidget);
   });
@@ -39,9 +22,14 @@ void main() {
   testWidgets('switching to Spanish translates the UI and is saved', (
     tester,
   ) async {
-    final repository = await pumpApp(tester);
-    await tester.tap(find.text('Explore the app'));
-    await tester.pumpAndSettle();
+    final settings = FakeSettingsRepository(
+      const AppSettings(languageCode: 'en'),
+    );
+    await pumpApp(
+      tester,
+      auth: FakeAuthRepository(user: testUser),
+      settings: settings,
+    );
 
     await tester.tap(find.byTooltip('Settings'));
     await tester.pumpAndSettle();
@@ -50,7 +38,7 @@ void main() {
 
     expect(find.text('Ajustes'), findsOneWidget);
     expect(find.text('Idioma'), findsOneWidget);
-    expect(repository.stored.languageCode, 'es');
+    expect(settings.stored.languageCode, 'es');
 
     // Back on home, the screen is in Spanish too.
     await tester.tap(find.byType(BackButton));
@@ -61,13 +49,16 @@ void main() {
   testWidgets('dark preference renders the dark theme', (tester) async {
     await pumpApp(
       tester,
-      settings: const AppSettings(
-        themePreference: ThemePreference.dark,
-        languageCode: 'en',
+      auth: FakeAuthRepository(),
+      settings: FakeSettingsRepository(
+        const AppSettings(
+          themePreference: ThemePreference.dark,
+          languageCode: 'en',
+        ),
       ),
     );
 
-    final context = tester.element(find.text('Explore the app'));
+    final context = tester.element(find.byType(LoginScreen));
     expect(Theme.of(context).brightness, Brightness.dark);
   });
 }
