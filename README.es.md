@@ -11,11 +11,12 @@
 organízalos en un cronograma por días, marca los lugares visitados como una lista de tareas y
 controla el presupuesto en cualquier moneda, con o sin conexión.
 
-> 🚧 **Estado:** Fase 0 (cimientos). Las funciones de abajo son el plan de la v1; mira la
+> 🚧 **Estado:** Fase 1 (autenticación). Las funciones de abajo son el plan de la v1; mira la
 > [hoja de ruta](#hoja-de-ruta).
 
 ## Funciones
 
+- 🔐 Acceso con correo y Google, y eliminación de la cuenta desde la app
 - 🧳 Viajes con búsqueda de destino, fechas, moneda base y presupuesto
 - 🗺️ Mapa con búsqueda de sitios, esenciales cercanos (cafés, cajeros, farmacias…) y fotos de Wikimedia
 - ✅ Lugares como lista de tareas: por visitar y visitados, sincronizados con el mapa
@@ -84,8 +85,10 @@ flutterfire configure --project=<id-de-tu-proyecto-firebase> --platforms=android
 `flutterfire configure` crea `lib/firebase_options.dart` (se sube al repo) y
 `android/app/google-services.json` (ignorado por Git; ver `android/app/google-services.json.example`).
 
-_Las huellas SHA para Google Sign-In y la clave del proveedor de mapas (`--dart-define`) se
-documentan en fases posteriores._
+Después activa los proveedores de acceso, registra tus huellas SHA y despliega las reglas de
+Firestore: mira [`docs/FIREBASE_SETUP.md`](docs/FIREBASE_SETUP.md) (en inglés).
+
+_La clave del proveedor de mapas (`--dart-define`) se documenta en una fase posterior._
 
 ### Ejecutar
 
@@ -108,7 +111,7 @@ _Las instrucciones del build de release llegan en la Fase 8 (`docs/RELEASE.md`).
 ## Hoja de ruta
 
 - [x] Fase 0 — Cimientos: tema, idiomas, navegación, CI
-- [ ] Fase 1 — Autenticación (correo y Google)
+- [x] Fase 1 — Autenticación (correo y Google)
 - [ ] Fase 2 — Viajes
 - [ ] Fase 3 — Mapa y lugares
 - [ ] Fase 4 — Cronograma

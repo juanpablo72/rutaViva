@@ -11,10 +11,11 @@
 them in a day-by-day itinerary, check off visited places like a to-do list and keep the budget under
 control in any currency — online or offline.
 
-> 🚧 **Status:** Phase 0 (foundations). Features below are the v1 plan; see the [roadmap](#roadmap).
+> 🚧 **Status:** Phase 1 (authentication). Features below are the v1 plan; see the [roadmap](#roadmap).
 
 ## Features
 
+- 🔐 Email and Google sign-in, with in-app account deletion
 - 🧳 Trips with destination search, dates, base currency and budget
 - 🗺️ Map with place search, nearby essentials (cafés, ATMs, pharmacies…) and photos from Wikimedia
 - ✅ Places as a to-do list: planned vs. visited, synced with the map
@@ -55,7 +56,8 @@ flowchart LR
 ```
 
 Widgets never call Firebase or HTTP directly: they talk to providers, which talk to repositories.
-Details in `docs/ARCHITECTURE.md` _(coming soon)_ and [`docs/DESIGN_SYSTEM.md`](docs/DESIGN_SYSTEM.md).
+Details in `docs/ARCHITECTURE.md` _(coming soon)_, [`docs/DATA_MODEL.md`](docs/DATA_MODEL.md)
+and [`docs/DESIGN_SYSTEM.md`](docs/DESIGN_SYSTEM.md).
 
 ## Getting started
 
@@ -82,8 +84,10 @@ flutterfire configure --project=<your-firebase-project-id> --platforms=android
 `flutterfire configure` creates `lib/firebase_options.dart` (committed) and
 `android/app/google-services.json` (git-ignored, see `android/app/google-services.json.example`).
 
-_SHA fingerprints for Google Sign-In and the map tile provider key (`--dart-define`) are documented
-in later phases._
+Then enable the sign-in providers, register your SHA fingerprints and deploy the Firestore rules:
+see [`docs/FIREBASE_SETUP.md`](docs/FIREBASE_SETUP.md).
+
+_The map tile provider key (`--dart-define`) is documented in a later phase._
 
 ### Run
 
@@ -106,7 +110,7 @@ _Release build instructions arrive in Phase 8 (`docs/RELEASE.md`)._
 ## Roadmap
 
 - [x] Phase 0 — Foundations: theme, localization, routing, CI
-- [ ] Phase 1 — Authentication (email and Google)
+- [x] Phase 1 — Authentication (email and Google)
 - [ ] Phase 2 — Trips
 - [ ] Phase 3 — Map and places
 - [ ] Phase 4 — Itinerary
