@@ -1,1 +1,24 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"rutaviva-5d2e8","appId":"1:830325275854:android:78c7e483b84f28c0e6249f","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"rutaviva-5d2e8","configurations":{"android":"1:830325275854:android:78c7e483b84f28c0e6249f"}}}}}}
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "rutaviva-5d2e8",
+          "appId": "1:830325275854:android:78c7e483b84f28c0e6249f",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "rutaviva-5d2e8",
+          "configurations": {
+            "android": "1:830325275854:android:78c7e483b84f28c0e6249f"
+          }
+        }
+      }
+    }
+  }
+}
